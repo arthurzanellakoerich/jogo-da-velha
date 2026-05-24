@@ -1,5 +1,5 @@
 Jogo da Velha em Java 🎮
-Desafio proposto pelo professor durante o programa Entra21 — um dos exercícios mais desafiadores até agora!
+Desafio proposto pelo professor durante o programa Entra21
 
 📖 Sobre o projeto
 Implementação completa do clássico Jogo da Velha no terminal, para dois jogadores, com validação de jogadas, detecção de vitória e empate.
